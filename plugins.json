@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "woocommerce",
+    "repo": "https://github.com/Oxchanger/oxpay-woocommerce",
+    "release": "https://github.com/Oxchanger/oxpay-woocommerce/releases/download/v1.1.0/oxpay-woocommerce.zip",
+    "ok": true
+  },
+  {
+    "slug": "prestashop",
+    "repo": "https://github.com/Oxchanger/oxpay-prestashop",
+    "release": "https://github.com/Oxchanger/oxpay-prestashop/releases/download/v1.0.0/oxpay-prestashop.zip",
+    "ok": true
+  },
+  {
+    "slug": "magento2",
+    "repo": "https://github.com/Oxchanger/oxpay-magento2",
+    "release": "https://github.com/Oxchanger/oxpay-magento2/releases/download/v1.0.0/oxpay-magento2.zip",
+    "ok": true
+  },
+  {
+    "slug": "opencart",
+    "repo": "https://github.com/Oxchanger/oxpay-opencart",
+    "release": "https://github.com/Oxchanger/oxpay-opencart/releases/download/v1.0.0/oxpay-opencart.zip",
+    "ok": true
+  },
+  {
+    "slug": "shopware6",
+    "repo": "https://github.com/Oxchanger/oxpay-shopware6",
+    "release": "https://github.com/Oxchanger/oxpay-shopware6/releases/download/v1.0.0/oxpay-shopware6.zip",
+    "ok": true
+  },
+  {
+    "slug": "odoo",
+    "repo": "https://github.com/Oxchanger/oxpay-odoo",
+    "release": "https://github.com/Oxchanger/oxpay-odoo/releases/download/v1.0.0/oxpay-odoo.zip",
+    "ok": true
+  },
+  {
+    "slug": "nopcommerce",
+    "repo": "https://github.com/Oxchanger/oxpay-nopcommerce",
+    "release": "https://github.com/Oxchanger/oxpay-nopcommerce/releases/download/v1.0.0/oxpay-nopcommerce.zip",
+    "ok": true
+  },
+  {
+    "slug": "cscart",
+    "repo": "https://github.com/Oxchanger/oxpay-cscart",
+    "release": "https://github.com/Oxchanger/oxpay-cscart/releases/download/v1.0.0/oxpay-cscart.zip",
+    "ok": true
+  },
+  {
+    "slug": "drupal-commerce",
+    "repo": "https://github.com/Oxchanger/oxpay-drupal-commerce",
+    "release": "https://github.com/Oxchanger/oxpay-drupal-commerce/releases/download/v1.0.0/oxpay-drupal-commerce.zip",
+    "ok": true
+  },
+  {
+    "slug": "joomla-virtuemart",
+    "repo": "https://github.com/Oxchanger/oxpay-joomla-virtuemart",
+    "release": "https://github.com/Oxchanger/oxpay-joomla-virtuemart/releases/download/v1.0.0/oxpay-joomla-virtuemart.zip",
+    "ok": true
+  },
+  {
+    "slug": "whmcs",
+    "repo": "https://github.com/Oxchanger/oxpay-whmcs",
+    "release": "https://github.com/Oxchanger/oxpay-whmcs/releases/download/v1.0.0/oxpay-whmcs.zip",
+    "ok": true
+  },
+  {
+    "slug": "fossbilling",
+    "repo": "https://github.com/Oxchanger/oxpay-fossbilling",
+    "release": "https://github.com/Oxchanger/oxpay-fossbilling/releases/download/v1.0.0/oxpay-fossbilling.zip",
+    "ok": true
+  },
+  {
+    "slug": "blesta",
+    "repo": "https://github.com/Oxchanger/oxpay-blesta",
+    "release": "https://github.com/Oxchanger/oxpay-blesta/releases/download/v1.0.0/oxpay-blesta.zip",
+    "ok": true
+  },
+  {
+    "slug": "paymenter",
+    "repo": "https://github.com/Oxchanger/oxpay-paymenter",
+    "release": "https://github.com/Oxchanger/oxpay-paymenter/releases/download/v1.0.0/oxpay-paymenter.zip",
+    "ok": true
+  },
+  {
+    "slug": "clientexec",
+    "repo": "https://github.com/Oxchanger/oxpay-clientexec",
+    "release": "https://github.com/Oxchanger/oxpay-clientexec/releases/download/v1.0.0/oxpay-clientexec.zip",
+    "ok": true
+  },
+  {
+    "slug": "invoiceninja",
+    "repo": "https://github.com/Oxchanger/oxpay-invoiceninja",
+    "release": "https://github.com/Oxchanger/oxpay-invoiceninja/releases/download/v1.0.0/oxpay-invoiceninja.zip",
+    "ok": true
+  },
+  {
+    "slug": "edd",
+    "repo": "https://github.com/Oxchanger/oxpay-edd",
+    "release": "https://github.com/Oxchanger/oxpay-edd/releases/download/v1.0.0/oxpay-edd.zip",
+    "ok": true
+  },
+  {
+    "slug": "pmpro",
+    "repo": "https://github.com/Oxchanger/oxpay-pmpro",
+    "release": "https://github.com/Oxchanger/oxpay-pmpro/releases/download/v1.0.0/oxpay-pmpro.zip",
+    "ok": true
+  },
+  {
+    "slug": "givewp",
+    "repo": "https://github.com/Oxchanger/oxpay-givewp",
+    "release": "https://github.com/Oxchanger/oxpay-givewp/releases/download/v1.0.0/oxpay-givewp.zip",
+    "ok": true
+  },
+  {
+    "slug": "medusa",
+    "repo": "https://github.com/Oxchanger/oxpay-medusa",
+    "release": "https://github.com/Oxchanger/oxpay-medusa/releases/download/v1.0.0/oxpay-medusa.zip",
+    "ok": true
+  },
+  {
+    "slug": "bagisto",
+    "repo": "https://github.com/Oxchanger/oxpay-bagisto",
+    "release": "https://github.com/Oxchanger/oxpay-bagisto/releases/download/v1.0.0/oxpay-bagisto.zip",
+    "ok": true
+  },
+  {
+    "slug": "sylius",
+    "repo": "https://github.com/Oxchanger/oxpay-sylius",
+    "release": "https://github.com/Oxchanger/oxpay-sylius/releases/download/v1.0.0/oxpay-sylius.zip",
+    "ok": true
+  },
+  {
+    "slug": "saleor",
+    "repo": "https://github.com/Oxchanger/oxpay-saleor",
+    "release": "https://github.com/Oxchanger/oxpay-saleor/releases/download/v1.0.0/oxpay-saleor.zip",
+    "ok": true
+  },
+  {
+    "slug": "xenforo",
+    "repo": "https://github.com/Oxchanger/oxpay-xenforo",
+    "release": "https://github.com/Oxchanger/oxpay-xenforo/releases/download/v1.0.0/oxpay-xenforo.zip",
+    "ok": true
+  },
+  {
+    "slug": "azuriom",
+    "repo": "https://github.com/Oxchanger/oxpay-azuriom",
+    "release": "https://github.com/Oxchanger/oxpay-azuriom/releases/download/v1.0.0/oxpay-azuriom.zip",
+    "ok": true
+  }
+]
