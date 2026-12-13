@@ -2,8 +2,10 @@
   {
     "slug": "woocommerce",
     "repo": "https://github.com/Oxchanger/oxpay-woocommerce",
-    "release": "https://github.com/Oxchanger/oxpay-woocommerce/releases/download/v1.1.0/oxpay-woocommerce.zip",
-    "ok": true
+    "release": "https://github.com/Oxchanger/oxpay-woocommerce/releases/download/v1.1.1/oxpay-woocommerce.zip",
+    "ok": true,
+    "version": "1.1.1",
+    "zipBytes": 13246
   },
   {
     "slug": "prestashop",

@@ -11,7 +11,7 @@ Accept **USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON,
 
 | # | Platform / CMS | Category | Version | Direct ZIP | GitHub Repo | Official Store / Directory |
 |---|---|---|---|---|---|---|
-| 1 | **WooCommerce (WordPress)** | E-Commerce & CMS | `v1.1.0` | [Download .ZIP](https://oxwallet.app/v1/pay/plugins/woocommerce.zip) | [Oxchanger/oxpay-woocommerce](https://github.com/Oxchanger/oxpay-woocommerce) | [Marketplace](https://wordpress.org/plugins/developers/add/) |
+| 1 | **WooCommerce (WordPress)** | E-Commerce & CMS | `v1.1.1` | [Download .ZIP](https://oxwallet.app/v1/pay/plugins/woocommerce.zip) | [Oxchanger/oxpay-woocommerce](https://github.com/Oxchanger/oxpay-woocommerce) | [Marketplace](https://wordpress.org/plugins/developers/add/) |
 | 2 | **PrestaShop 8 & 9** | E-Commerce & CMS | `v1.0.0` | [Download .ZIP](https://oxwallet.app/v1/pay/plugins/prestashop.zip) | [Oxchanger/oxpay-prestashop](https://github.com/Oxchanger/oxpay-prestashop) | [Marketplace](https://addons.prestashop.com/) |
 | 3 | **Magento 2 / Adobe Commerce** | E-Commerce & CMS | `v1.0.0` | [Download .ZIP](https://oxwallet.app/v1/pay/plugins/magento2.zip) | [Oxchanger/oxpay-magento2](https://github.com/Oxchanger/oxpay-magento2) | [Marketplace](https://commercemarketplace.adobe.com/) |
 | 4 | **OpenCart 3 & 4** | E-Commerce & CMS | `v1.0.0` | [Download .ZIP](https://oxwallet.app/v1/pay/plugins/opencart.zip) | [Oxchanger/oxpay-opencart](https://github.com/Oxchanger/oxpay-opencart) | [Marketplace](https://www.opencart.com/index.php?route=marketplace/extension) |
