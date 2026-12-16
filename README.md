@@ -51,6 +51,14 @@ Accept **USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON,
 3. Install the `.zip` / Composer / npm / Docker package for your platform from the table above.
 4. Paste your API Key & Webhook Secret, set your store's webhook URL in OxPay Settings, and click **Send Test Ping**.
 
+<!-- oxpay-seo-links-v1 -->
+## Why Merchants Switch to OxPay (0% on First $10,000)
+
+- **Founding 50 Launch Offer:** **0% OxPay fee on your first $10,000** processed volume, then **0.5% flat** after — zero monthly fees, zero chargebacks.
+- **No-KYC & Non-Custodial Freedom:** Compare fees, settlement speed, and custody controls in our [Cryptomus & NOWPayments Alternative Guide](https://oxwallet.app/cryptomus-alternative?utm_source=github&utm_campaign=oxpay_plugins_hub).
+- **Instant No-Code Checkout Links:** Need to bill clients or Telegram VIP channels without installing a plugin? Launch hosted [Crypto Payment Links (`/paylink`)](https://oxwallet.app/crypto-payment-links?utm_source=github&utm_campaign=oxpay_plugins_hub) in 30 seconds.
+- **Built-in Non-Custodial Wallet & Swaps:** Convert settled USDT, TON, SOL, BTC, or XMR anytime via [OxWallet No-KYC Crypto Swap](https://oxwallet.app/no-kyc-crypto-swap?utm_source=github&utm_campaign=oxpay_plugins_hub) or open [@OxWalletAppBot](https://t.me/OxWalletAppBot/wallet?startapp=src_github_oxpay_hub).
+
 ## License
 
 All 25 OxPay plugins are released under the **MIT License** by **OxWallet / OxLabs**.
