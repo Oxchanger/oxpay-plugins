@@ -39,9 +39,15 @@ Accept **USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON,
 
 ## Universal REST API & Webhook Spec
 
+- **Interactive Developer Docs:** https://oxwallet.app/docs
+- **OpenAPI 3.1 Spec:** https://oxwallet.app/openapi.json
+- **Full LLM Reference (`llms-full.txt`):** https://oxwallet.app/llms-full.txt
+- **Portable AI Agent Skill (`SKILL.md`):** https://oxwallet.app/SKILL.md
+- **Official MCP Server (`@oxwallet/oxpay-mcp`):** `npx -y @oxwallet/oxpay-mcp` (manifest: https://oxwallet.app/.well-known/mcp.json)
 - **Create Invoice:** `POST https://oxwallet.app/v1/pay/invoices` (`Header: X-OxPay-Key`)
 - **Check Invoice:** `GET https://oxwallet.app/v1/pay/invoices/{invoiceCode}`
 - **Plugins Catalog API:** `GET https://oxwallet.app/v1/pay/plugins`
+- **Zero-Auth Sandbox Demo:** `POST https://oxwallet.app/v1/pay/checkout/demo`
 - **Webhook Signature:** `HMAC-SHA256(webhook_secret, "{X-OxPay-Timestamp}.{raw_body}")` verified against `X-OxPay-Signature`.
 
 ## Quick Start (60 Seconds)
